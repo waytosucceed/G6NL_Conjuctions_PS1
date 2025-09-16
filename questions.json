@@ -1,0 +1,160 @@
+{
+  "heading": "Conjunctions",
+  "topics": [
+    {
+      "heading": "Conjunctions",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "Which conjunction is used to show addition in a sentence?",
+    "options": ["But", "Or", "And", "Yet"],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Fill in the blank with the correct subordinating conjunction: _____ we arrive early, we'll get good seats.",
+    "options": ["If", "And", "But", "Or"],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Which of these is a correlative conjunction pair?",
+    "options": ["Because/since", "Not only/but also", "When/while", "None of the above"],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "What type of conjunction is 'unless'?",
+    "options": ["Coordinating", "Subordinating", "Correlative"],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Fill in the blank with the correct coordinating conjunction: I wanted to go swimming, _____ the pool was closed.",
+    "options": ["and", "but", "or", "so"],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Which conjunction pair is used to present two negative options?",
+    "options": ["Either/or", "Both/and", "Whether/or", "Neither/nor"],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": "What type of conjunction is used in this sentence: 'As soon as the bell rings, we can leave.'?",
+    "options": ["Coordinating", "Subordinating", "Correlative", "None of the above"],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Which of these is not a coordinating conjunction?",
+    "options": ["For", "Nor", "Yet", "Because"],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "What type of conjunction is 'yet'?",
+    "options": ["Coordinating", "Subordinating", "Correlative"],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Which of these conjunction pairs is used to present alternatives?",
+    "options": ["Both/and", "Whether/or", "Neither/nor", "Not only/but also"],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "What type of conjunction is used in this sentence: <br>\"I'll bring either pizza or salad to the party.\"?",
+    "options": ["Coordinating", "Subordinating", "Correlative"],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "Fill in the blank with the correct coordinating conjunction: The movie was long _____ interesting.",
+    "options": ["yet", "and", "nor", "for"],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "What type of conjunction is 'in order that'?",
+    "options": ["Coordinating", "Subordinating", "Correlative"],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Which of these is not a correlative conjunction pair?",
+    "options": ["Not only/but also", "Either/or", "Both/and", "When/then"],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": "Fill in the blank with the correct subordinating conjunction: _____ it was raining, we still went for a walk.",
+    "options": ["Even though", "And", "But", "Or"],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "Which conjunction is used to show cause and effect?",
+    "options": ["And", "But", "Or", "Therefore"],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": "What type of conjunction is 'nor'?",
+    "options": ["Coordinating", "Subordinating", "Correlative"],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "Fill in the blank with the correct correlative conjunction: She is _____ intelligent _____ hardworking.",
+    "options": ["either/or", "neither/nor", "not only/but also", "none of the above"],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": "Which of these is a subordinating conjunction?",
+    "options": ["For", "Nor", "Although", "Yet"],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "What type of conjunction is used in this sentence: 'We can go to the park or stay home.'?",
+    "options": ["Coordinating", "Subordinating", "Correlative"],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": "Fill in the blanks with the appropriate conjunctions: _________ the weather forecast predicted rain, we decided to go on our hike _________ we were prepared with raincoats and umbrellas.",
+    "options": ["Although / because", "Since / but", "While / and", "Even though / for"],
+    "answer": 0
+  },
+  {
+    "questionNo": 22,
+    "question": "The company's new policy states that _________ employees _________ managers are allowed to use social media during work hours.",
+    "options": ["both / and", "either / or", "neither / nor", "not only / but also"],
+    "answer": 2
+  },
+  {
+    "questionNo": 23,
+    "question": "What does the word extravagant mean?",
+    "options": ["Simple and ordinary", "Very expensive or showy", "Small and cheap"],
+    "answer": 1
+  },
+  {
+    "questionNo": 24,
+    "question": "Choose the correct sentence using the word accommodations.",
+    "options": [
+      "The hotel provides comfortable accommodations for all its guests.",
+      "He accommodations his toys in the cupboard.",
+      "Accommodations means eating food."
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
